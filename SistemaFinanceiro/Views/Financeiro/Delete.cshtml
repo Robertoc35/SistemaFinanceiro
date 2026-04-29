@@ -1,0 +1,65 @@
+﻿@model Lancamento
+
+<div class="container-md">
+
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div class="card shadow border-danger">
+                <div class="card-header bg-danger text-white">
+                    <h5 class="mb-0">
+                        <i class="bi">Confirmar Exclusao</i>
+                    </h5>
+                </div>
+                <div class="card-body">
+                    <p class="text-danger fw-bold">
+                        Tem certeza que deseja excluir este lancamento?
+                        
+                    </p>
+                    <ul class="list-group mb-3">
+                        <li class="list-group-item">
+                            <strong>Descricao:</strong> @Model.Descricao
+                        </li>
+                        <li class="list-group-item">
+                            <strong>Valor:</strong> R$ @Model.Valor.ToString("F2")
+                        </li>
+                        <li class="list-group-item">
+                            <strong>Tipo:</strong>
+                            @if (Model.Tipo == "Receita")
+                            {
+                                <span class="badge bg-success">
+                                    <i class="bi bi-arrow-up"></i> Receita
+                                </span>
+                            }
+                            else
+                            {
+                                <span class="badge bg-danger">
+                                    <i class="bi bi-arrow-down"></i> Despesa
+                                </span>
+                            }
+
+                        </li>
+                        <li class="list-group-item">
+                            <strong>Categoria:</strong> @Model.Categoria
+                        </li>
+                        <li class="list-group-item">
+                            <strong>Data:</strong> @Model.Data.ToString("dd/MM/yyyy")
+                        </li>
+                    </ul>
+                    <form asp-action="DeleteConfirmed" method="post" class="d-flex justify-content-between">
+                        <input type="hidden" name="Id" value="@Model.ID" />
+                       
+                        <a asp-action="Index" class="btn btn-secondary active">
+                            <i class="bi bi-arrow-left"></i> Cancelar
+                        </a>
+                        <button type="submit" class="btn btn-danger">
+                            <i class="bi bi-trash"></i> Excluir
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

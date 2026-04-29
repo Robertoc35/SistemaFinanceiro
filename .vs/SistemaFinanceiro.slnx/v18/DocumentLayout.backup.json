@@ -1,0 +1,82 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Projetos_2026\\SistemaFinanceiro\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{409CB183-8149-9F62-40E7-2D008A77C4EF}|SistemaFinanceiro\\SistemaFinanceiro.csproj|c:\\projetos_2026\\sistemafinanceiro\\sistemafinanceiro\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{409CB183-8149-9F62-40E7-2D008A77C4EF}|SistemaFinanceiro\\SistemaFinanceiro.csproj|solutionrelative:sistemafinanceiro\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{409CB183-8149-9F62-40E7-2D008A77C4EF}|SistemaFinanceiro\\SistemaFinanceiro.csproj|c:\\projetos_2026\\sistemafinanceiro\\sistemafinanceiro\\views\\financeiro\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{409CB183-8149-9F62-40E7-2D008A77C4EF}|SistemaFinanceiro\\SistemaFinanceiro.csproj|solutionrelative:sistemafinanceiro\\views\\financeiro\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{409CB183-8149-9F62-40E7-2D008A77C4EF}|SistemaFinanceiro\\SistemaFinanceiro.csproj|c:\\projetos_2026\\sistemafinanceiro\\sistemafinanceiro\\views\\financeiro\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{409CB183-8149-9F62-40E7-2D008A77C4EF}|SistemaFinanceiro\\SistemaFinanceiro.csproj|solutionrelative:sistemafinanceiro\\views\\financeiro\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Projetos_2026\\SistemaFinanceiro\\SistemaFinanceiro\\Views\\Financeiro\\Delete.cshtml",
+              "RelativeDocumentMoniker": "SistemaFinanceiro\\Views\\Financeiro\\Delete.cshtml",
+              "ToolTip": "C:\\Projetos_2026\\SistemaFinanceiro\\SistemaFinanceiro\\Views\\Financeiro\\Delete.cshtml",
+              "RelativeToolTip": "SistemaFinanceiro\\Views\\Financeiro\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-17T12:08:11.801Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Projetos_2026\\SistemaFinanceiro\\SistemaFinanceiro\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "SistemaFinanceiro\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Projetos_2026\\SistemaFinanceiro\\SistemaFinanceiro\\Views\\Home\\Privacy.cshtml*",
+              "RelativeToolTip": "SistemaFinanceiro\\Views\\Home\\Privacy.cshtml*",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABsAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-17T11:32:05.08Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Projetos_2026\\SistemaFinanceiro\\SistemaFinanceiro\\Views\\Financeiro\\Index.cshtml",
+              "RelativeDocumentMoniker": "SistemaFinanceiro\\Views\\Financeiro\\Index.cshtml",
+              "ToolTip": "C:\\Projetos_2026\\SistemaFinanceiro\\SistemaFinanceiro\\Views\\Financeiro\\Index.cshtml",
+              "RelativeToolTip": "SistemaFinanceiro\\Views\\Financeiro\\Index.cshtml",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAAEoAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-06T18:17:29.578Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

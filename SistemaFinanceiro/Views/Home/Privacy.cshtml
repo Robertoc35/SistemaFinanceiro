@@ -1,0 +1,44 @@
+﻿@{
+    ViewData["Title"] = "Login";
+}
+<div class="container-md">
+
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div class="card shadow border-dark">
+                <div class="card-header bs-secondary-bg text-blue">
+                    <h5 class="mb-0">
+                        <i class="bi">@ViewData["Title"]</i>
+                    </h5>
+                </div>
+                <p></p>
+                <form class="row justify-content-center">
+                    <div class="row mb-6">
+                        <label for="inputNome" class="col-sm-2 col-form-label">Nome</label>
+                        <div class="col-sm-6">
+                            <input type="text" class="form-control text-capitalize" id="inputNome">
+                        </div>
+                    </div><p></p>
+                    <div class="row mb-6">
+                        <label for="inputPassword" class="col-sm-2 col-form-label">Password</label>
+                        <div class="col-sm-6">
+                            <input type="password" class="form-control" id="inputPassword">
+                        </div>
+                    </div>
+                    <div class="row mb-6" style="padding-left:15px;padding:10px;">
+                        <button type="submit" class="btn btn-primary">Sign in</button>
+                        <button type="reset" class="btn">Sair</button>
+
+                    </div>
+
+
+                </form>
+
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

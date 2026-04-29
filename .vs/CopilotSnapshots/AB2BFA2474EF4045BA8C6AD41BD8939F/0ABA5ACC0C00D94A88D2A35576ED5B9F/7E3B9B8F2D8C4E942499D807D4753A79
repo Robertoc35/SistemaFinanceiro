@@ -1,0 +1,6 @@
+﻿namespace SistemaFinanceiro.Models
+{
+    public class FiltroFinanceiro
+    {
+    }
+}
