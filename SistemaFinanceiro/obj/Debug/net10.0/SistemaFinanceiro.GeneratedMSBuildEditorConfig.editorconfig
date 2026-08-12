@@ -17,63 +17,64 @@ build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.TargetFrameworkIdentifier = .NETCoreApp
 build_property.TargetFrameworkVersion = v10.0
+build_property.EntryPointFilePath = 
 build_property.RootNamespace = SistemaFinanceiro
 build_property.RootNamespace = SistemaFinanceiro
-build_property.ProjectDir = C:\Projetos2026\SistemaFinanceiro\SistemaFinanceiro\
+build_property.ProjectDir = C:\Projetos_2026\SistemaFinanceiro\SistemaFinanceiro\
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
 build_property.RazorLangVersion = 10.0
 build_property.SupportLocalizedComponentNames = 
 build_property.GenerateRazorMetadataSourceChecksumAttributes = 
-build_property.MSBuildProjectDirectory = C:\Projetos2026\SistemaFinanceiro\SistemaFinanceiro
+build_property.MSBuildProjectDirectory = C:\Projetos_2026\SistemaFinanceiro\SistemaFinanceiro
 build_property._RazorSourceGeneratorDebug = 
 build_property.EffectiveAnalysisLevelStyle = 10.0
 build_property.EnableCodeStyleSeverity = 
 
-[C:/Projetos2026/SistemaFinanceiro/SistemaFinanceiro/Views/Financeiro/Create.cshtml]
+[C:/Projetos_2026/SistemaFinanceiro/SistemaFinanceiro/Views/Financeiro/Create.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRmluYW5jZWlyb1xDcmVhdGUuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Projetos2026/SistemaFinanceiro/SistemaFinanceiro/Views/Financeiro/Delete.cshtml]
+[C:/Projetos_2026/SistemaFinanceiro/SistemaFinanceiro/Views/Financeiro/Delete.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRmluYW5jZWlyb1xEZWxldGUuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Projetos2026/SistemaFinanceiro/SistemaFinanceiro/Views/Financeiro/Index.cshtml]
+[C:/Projetos_2026/SistemaFinanceiro/SistemaFinanceiro/Views/Financeiro/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRmluYW5jZWlyb1xJbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Projetos2026/SistemaFinanceiro/SistemaFinanceiro/Views/Financeiro/Update.cshtml]
+[C:/Projetos_2026/SistemaFinanceiro/SistemaFinanceiro/Views/Financeiro/Update.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRmluYW5jZWlyb1xVcGRhdGUuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Projetos2026/SistemaFinanceiro/SistemaFinanceiro/Views/Financeiro/_GridFiltrada.cshtml]
+[C:/Projetos_2026/SistemaFinanceiro/SistemaFinanceiro/Views/Financeiro/_GridFiltrada.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRmluYW5jZWlyb1xfR3JpZEZpbHRyYWRhLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Projetos2026/SistemaFinanceiro/SistemaFinanceiro/Views/Home/Index.cshtml]
+[C:/Projetos_2026/SistemaFinanceiro/SistemaFinanceiro/Views/Home/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Projetos2026/SistemaFinanceiro/SistemaFinanceiro/Views/Home/Privacy.cshtml]
+[C:/Projetos_2026/SistemaFinanceiro/SistemaFinanceiro/Views/Home/Privacy.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQcml2YWN5LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Projetos2026/SistemaFinanceiro/SistemaFinanceiro/Views/Shared/Error.cshtml]
+[C:/Projetos_2026/SistemaFinanceiro/SistemaFinanceiro/Views/Shared/Error.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Projetos2026/SistemaFinanceiro/SistemaFinanceiro/Views/Shared/_ValidationScriptsPartial.cshtml]
+[C:/Projetos_2026/SistemaFinanceiro/SistemaFinanceiro/Views/Shared/_ValidationScriptsPartial.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Projetos2026/SistemaFinanceiro/SistemaFinanceiro/Views/_ViewImports.cshtml]
+[C:/Projetos_2026/SistemaFinanceiro/SistemaFinanceiro/Views/_ViewImports.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Projetos2026/SistemaFinanceiro/SistemaFinanceiro/Views/_ViewStart.cshtml]
+[C:/Projetos_2026/SistemaFinanceiro/SistemaFinanceiro/Views/_ViewStart.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Projetos2026/SistemaFinanceiro/SistemaFinanceiro/Views/Shared/_Layout.cshtml]
+[C:/Projetos_2026/SistemaFinanceiro/SistemaFinanceiro/Views/Shared/_Layout.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = b-hiayoxyl2d
